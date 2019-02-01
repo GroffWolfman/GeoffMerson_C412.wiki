@@ -1,4 +1,4 @@
-Two Contemporary Examples:
+#Two Contemporary Examples:
 
 1. Deep Dream (And more similar examples) 
 
@@ -21,7 +21,7 @@ Because of the abstract nature of both the deep dream style and the AI art creat
 >The premise here is to sort images by similarity. Which is the secondary goal of the curators. The curators each look for specifics, so the images each of them select should all be similar enough. In addition there is a common trait between the two projects as the program takes existing assets and forms them into something new and unique in its own way.
 
 
-Historical Example:
+#Historical Example:
 
 Bottega / Studiolo :
 
