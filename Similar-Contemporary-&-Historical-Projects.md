@@ -25,7 +25,11 @@ Because of the abstract nature of both the deep dream style and the AI art creat
 
 Bottega / Studiolo :
 
-The studio or workshop of a major artist in which other artists may participate in the execution of the projects or commissions of the major artist
+Bottega : The studio or workshop of a major artist in which other artists may participate in the execution of the projects or commissions of the major artist
+
+Studiolo: A private study decorated with paintings and other works of art, popular in Italy from the 14th to the 16th centuries.
+
+
 
 ![Bottega Image](https://d5wt70d4gnm1t.cloudfront.net/media/a-s/articles/1187-025060484819/the-evolution-of-the-artists-studio-900x450.jpg)
 
