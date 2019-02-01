@@ -2,7 +2,9 @@ Two Contemporary Examples:
 
 1. Deep Dream et al. 
 https://www.instapainting.com/ai-painter
+
 http://www.miketyka.com/?s=deepdream
+
 AI based image distortion and organization, making art from existing images 
 > How is it useful/related? 
 Image analysis is required to distort the images, in order to understand how to curate the art, the bots will be required to understand what makes up the image.
